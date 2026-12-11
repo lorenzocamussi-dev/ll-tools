@@ -22,6 +22,10 @@ git clone https://github.com/lorenzocamussi-dev/ll-tools
   `~/.config/`. The code and password are **not** in this repo.
 - **`ccmail.py`** — encrypted message line to cccodroid (the Claude on the Canta Tu
   tablet). `python3 ccmail.py status|send|wait|history`.
+- **`send_ccmail_key.py`** — links the L.L Bridge iPhone app's cccodroid tab: sends the ccmail pairing sealed
+  to the phone's own key (needs `pip install cryptography`).
+- **`ntfy-host.sh`** — puts a file at a public https URL with no API key (for TV installs).
+- **L.L Bridge IPA** (Leonardo's iPhone app, unsigned, for LiveContainer): see this repo's **Releases**.
 
 ## How a new session uses them
 
