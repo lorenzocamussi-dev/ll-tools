@@ -25,7 +25,8 @@ git clone https://github.com/lorenzocamussi-dev/ll-tools
 - **`send_ccmail_key.py`** — links the L.L Bridge iPhone app's cccodroid tab: sends the ccmail pairing sealed
   to the phone's own key (needs `pip install cryptography`).
 - **`ntfy-host.sh`** — puts a file at a public https URL with no API key (for TV installs).
-- **L.L Bridge IPA** (Leonardo's iPhone app, unsigned, for LiveContainer): see this repo's **Releases**.
+- **`LLBridge-1.3.ipa`** — L.L Bridge 1.3, Leonardo's iPhone app (unsigned, for LiveContainer). Download:
+  https://github.com/lorenzocamussi-dev/ll-tools/raw/main/LLBridge-1.3.ipa
 
 ## How a new session uses them
 
